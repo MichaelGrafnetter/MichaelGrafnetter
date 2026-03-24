@@ -22,12 +22,6 @@ Functionality exposed in my PowerShell modules is also available through these N
 - 🔑[DSInternals.Win32.WebAuthn](https://www.nuget.org/packages/DSInternals.Win32.WebAuthn)
 - 🔑[DSInternals.Win32.WebAuthn.Adapter](https://www.nuget.org/packages/DSInternals.Win32.WebAuthn.Adapter)
 
-I have also re-packaged the [ManagedEsent](https://github.com/microsoft/ManagedEsent) project from Microsoft, as the original binaries have broken digital signatures:
-
-- 📎[DSInternals.ManagedEsent.Interop](https://www.nuget.org/packages/DSInternals.ManagedEsent.Interop)
-- 📎[DSInternals.ManagedEsent.Isam](https://www.nuget.org/packages/DSInternals.ManagedEsent.Isam)
-- 📎[DSInternals.ManagedEsent.PersistentDictionary](https://www.nuget.org/packages/DSInternals.ManagedEsent.PersistentDictionary)
-
 #### Group Policy ADMX Templates
 
 - 📜[Microsoft Defender Attack Surface Reduction (ASR)](https://github.com/MichaelGrafnetter/defender-asr-admx)
@@ -37,4 +31,5 @@ I have also re-packaged the [ManagedEsent](https://github.com/microsoft/ManagedE
 #### Other Projects
 
 - 🛡️[Active Directory Firewall](https://github.com/MichaelGrafnetter/active-directory-firewall)
+- 🔎[Okta Collector for BloodHound (OktaHound)](https://github.com/SpecterOps/OktaHound)
 - 🔎[BloodHound OpenGraph Entra ID Authentication Policy Data Collector](https://github.com/MichaelGrafnetter/EntraAuthPolicyHound)
