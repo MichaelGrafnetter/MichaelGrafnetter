@@ -30,6 +30,7 @@ Functionality exposed in my PowerShell modules is also available through these N
 
 #### Other Projects
 
+- 🔐[Pass-the-Passkey Family of Attacks](https://github.com/SpecterOps/pass-the-passkey)
 - 🛡️[Active Directory Firewall](https://github.com/MichaelGrafnetter/active-directory-firewall)
 - 🔎[Okta Collector for BloodHound (OktaHound)](https://github.com/SpecterOps/OktaHound)
 - 🔎[BloodHound OpenGraph Entra ID Authentication Policy Data Collector](https://github.com/MichaelGrafnetter/EntraAuthPolicyHound)
