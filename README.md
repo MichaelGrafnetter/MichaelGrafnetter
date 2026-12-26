@@ -7,13 +7,15 @@ My flagship projects are the [DSInternals PowerShell module](https://github.com/
 #### Windows Tools
 
 - 🪪 [DSInternals SID Extension View](https://github.com/MichaelGrafnetter/sid-extension-view) - Displays the SID extension in the Windows certificate viewer.
-- 🛡️ [Active Directory Firewall](https://github.com/MichaelGrafnetter/active-directory-firewall) - Protects Active Directory through Windows RPC filtering.
+- 🛡️ [Active Directory Firewall](https://github.com/MichaelGrafnetter/active-directory-firewall) - Host-based firewall hardening for domain controllers, deployed through Group Policy, including RPC filters.
 
 #### PowerShell Modules
 
 - 📑[DSInternals](https://www.powershellgallery.com/packages/DSInternals) - Active Directory password auditing, ntds.dit database file manipulation, and much more.
 - 🔑[DSInternals.Passkeys](https://www.powershellgallery.com/packages/DSInternals.Passkeys) - Administrative registration of passkeys in Microsoft Entra ID and Okta.
+  ([source](https://github.com/MichaelGrafnetter/webauthn-interop))
 - 🛡️[DSInternals.RpcFilters](https://www.powershellgallery.com/packages/DSInternals.RpcFilters) - Management of RPC filters in the Windows Filtering Platform (WFP).
+  ([source](https://github.com/MichaelGrafnetter/RPCFilterManager))
 
 #### .NET Libraries and NuGet Packages
 
@@ -26,6 +28,7 @@ Functionality exposed in my PowerShell modules is also available through these N
 - 🛡️[DSInternals.Win32.RpcFilters](https://www.nuget.org/packages/DSInternals.Win32.RpcFilters)
 - 🔑[DSInternals.Win32.WebAuthn](https://www.nuget.org/packages/DSInternals.Win32.WebAuthn)
 - 🔑[DSInternals.Win32.WebAuthn.Adapter](https://www.nuget.org/packages/DSInternals.Win32.WebAuthn.Adapter)
+- 🪪[HID.Crescendo.SDK](https://www.nuget.org/packages/HID.Crescendo.SDK) - Unofficial packaging of the HID Crescendo SDK for smart cards and security keys.
 
 #### Group Policy ADMX Templates
 
